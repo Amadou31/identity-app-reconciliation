@@ -15,5 +15,5 @@
 4. Separate orphaned integrations from low-use but required applications.
 5. Prioritize certificate expiry and critical manual provisioning.
 6. Convert direct assignments to governed groups.
-7. Record owner, action, due date, and validation contact for every finding.
+7. Record severity, evidence, recommended action, owner team, and status for every finding.
 8. Re-run reconciliation after remediation and compare counts.
