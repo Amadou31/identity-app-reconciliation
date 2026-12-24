@@ -52,13 +52,15 @@ Examples of High findings requiring priority review:
 
 ## Screenshots
 
-*Taken before the missing technical contact check was added, so they show 52 findings instead of 54.*
-
 ### Terminal summary
+*Taken before the missing technical contact check was added, so it shows 52 findings instead of 54.*
+
 ![Terminal summary](screenshots/01-terminal-summary.png)
 
-### Findings spreadsheet
-![Findings spreadsheet](screenshots/02-findings-spreadsheet.png)
+### Findings table
+Part of `output/findings.csv`, viewed on GitHub.
+
+![Findings table](screenshots/02-findings-spreadsheet.png)
 
 ## What this demonstrates
 Identity inventory reconciliation, SSO application governance, ownership accountability, certificate lifecycle tracking, access assignment hygiene, and evidence-based remediation planning.
