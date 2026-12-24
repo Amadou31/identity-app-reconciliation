@@ -53,8 +53,6 @@ Examples of High findings requiring priority review:
 ## Screenshots
 
 ### Terminal summary
-*Taken before the missing technical contact check was added, so it shows 52 findings instead of 54.*
-
 ![Terminal summary](screenshots/01-terminal-summary.png)
 
 ### Findings table
