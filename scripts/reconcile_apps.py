@@ -42,6 +42,10 @@ def main():
             add(findings, app, "Medium", "Missing test contact",
                 "No test contact recorded",
                 "Add a test contact who can validate SSO changes before production release.")
+        if not app["technical_contact"]:
+            add(findings, app, "Medium", "Missing technical contact",
+                "No technical contact recorded",
+                "Add a technical contact who can support SSO changes and outages.")
         if int(app["last_sign_in_days_ago"]) > 90:
             severity = "High" if app["criticality"] in {"Critical", "High"} else "Medium"
             add(findings, app, severity, "No recent sign-in activity",
