@@ -1,0 +1,15 @@
+Identity Application Reconciliation Summary
+Applications reviewed: 40
+Total findings: 52
+High findings: 19
+Medium findings: 33
+
+Findings by category:
+- No recent sign-in activity: 12
+- Direct user assignments: 9
+- Missing or departed application owner: 8
+- Missing test contact: 8
+- Legacy authentication pattern: 8
+- SAML certificate expiring soon: 4
+- Active application with no assignments: 2
+- Manual provisioning for critical application: 1

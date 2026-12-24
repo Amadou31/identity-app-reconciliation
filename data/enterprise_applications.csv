@@ -1,0 +1,41 @@
+app_id,app_name,protocol,owner_team,owner_status,technical_contact,test_contact,provisioning_method,assignment_type,assigned_groups,direct_assigned_users,last_sign_in_days_ago,saml_certificate_expiry_days,status,environment,criticality
+APP-001,HR Portal,SAML,Identity Team,Active,tech.contact01@example.com,test.user01@example.com,SCIM,Security group,2,0,5,210,Active,Production,Medium
+APP-002,Payroll,OIDC,HR Technology,Active,tech.contact02@example.com,test.user02@example.com,Just-in-time,Direct users,0,14,12,,Active,Production,Critical
+APP-003,Benefits Enrollment,SAML,Finance Systems,Active,tech.contact03@example.com,,Manual,Security group,4,0,45,90,Active,Production,High
+APP-004,Learning Management,OIDC,,Missing,tech.contact04@example.com,test.user04@example.com,SCIM,Security group,1,0,120,,Active,Production,Medium
+APP-005,Recruiting ATS,SAML,Digital Platform,Active,tech.contact05@example.com,test.user05@example.com,Just-in-time,Security group,2,0,8,180,Active,Production,Medium
+APP-006,Time and Attendance,OIDC,Security Operations,Active,tech.contact06@example.com,test.user06@example.com,Manual,Direct users,0,42,20,,Active,Production,High
+APP-007,Point of Sale Reporting,SAML,IT Operations,Active,tech.contact07@example.com,,SCIM,Security group,4,0,95,8,Active,Production,Critical
+APP-008,Inventory Management,OIDC,Former Employee,Departed,tech.contact08@example.com,test.user08@example.com,Just-in-time,Security group,1,0,3,,Active,Production,Medium
+APP-009,Warehouse Management,LDAP,Identity Team,Active,,test.user09@example.com,Manual,Security group,2,0,180,,Active,Production,High
+APP-010,Order Management,API key,HR Technology,Active,tech.contact10@example.com,test.user10@example.com,SCIM,Direct users,0,70,15,,Active,Production,Critical
+APP-011,E-commerce Admin,SAML,,Missing,tech.contact11@example.com,test.user11@example.com,Just-in-time,Security group,4,0,5,210,Active,Production,Medium
+APP-012,Customer Support CRM,OIDC,Retail Systems,Active,tech.contact12@example.com,,Manual,Security group,1,0,12,,Active,Production,High
+APP-013,Marketing Automation,SAML,Digital Platform,Active,tech.contact13@example.com,test.user13@example.com,SCIM,Security group,2,0,45,90,Active,Production,Medium
+APP-014,Email Security Gateway,OIDC,Security Operations,Active,tech.contact14@example.com,test.user14@example.com,Just-in-time,Direct users,0,13,120,,Active,Production,Medium
+APP-015,VPN Gateway,SAML,IT Operations,Active,tech.contact15@example.com,test.user15@example.com,Manual,Security group,0,0,8,180,Active,Production,Critical
+APP-016,Privileged Access Vault,OIDC,Data Platform,Active,tech.contact16@example.com,,SCIM,Security group,1,0,20,,Active,Production,Critical
+APP-017,IT Service Management,SAML,Identity Team,Active,tech.contact17@example.com,test.user17@example.com,Just-in-time,Security group,2,0,95,8,Active,Production,Medium
+APP-018,Code Repository,OIDC,HR Technology,Active,tech.contact18@example.com,test.user18@example.com,Manual,Direct users,0,41,3,,Active,Production,High
+APP-019,CI CD Pipeline,LDAP,,Missing,tech.contact19@example.com,test.user19@example.com,SCIM,Security group,4,0,180,,Active,Production,Medium
+APP-020,Cloud Console,API key,Retail Systems,Active,tech.contact20@example.com,test.user20@example.com,Just-in-time,Security group,1,0,15,,Active,Production,Critical
+APP-021,Data Warehouse,SAML,Digital Platform,Active,tech.contact21@example.com,,Manual,Security group,2,0,5,210,Active,Production,High
+APP-022,Business Intelligence,OIDC,Security Operations,Active,tech.contact22@example.com,test.user22@example.com,SCIM,Direct users,0,69,12,,Active,Production,Medium
+APP-023,Expense Management,SAML,Former Employee,Departed,tech.contact23@example.com,test.user23@example.com,Just-in-time,Security group,4,0,45,90,Active,Production,Medium
+APP-024,Travel Booking,OIDC,Data Platform,Active,,test.user24@example.com,Manual,Security group,1,0,120,,Active,Production,High
+APP-025,Contract Management,SAML,Identity Team,Active,tech.contact25@example.com,test.user25@example.com,SCIM,Security group,2,0,8,180,Active,Production,Medium
+APP-026,Vendor Portal,OIDC,HR Technology,Active,tech.contact26@example.com,test.user26@example.com,Just-in-time,Direct users,0,12,20,,Active,Production,Medium
+APP-027,Store Operations,SAML,,Missing,tech.contact27@example.com,test.user27@example.com,Manual,Security group,4,0,95,8,Active,Production,High
+APP-028,Loss Prevention Case Management,OIDC,Retail Systems,Active,tech.contact28@example.com,,SCIM,Security group,1,0,3,,Active,Production,Medium
+APP-029,Gift Card Platform,LDAP,Digital Platform,Active,tech.contact29@example.com,test.user29@example.com,Just-in-time,Security group,2,0,180,,Active,Production,Critical
+APP-030,Loyalty Platform,API key,Security Operations,Active,tech.contact30@example.com,test.user30@example.com,Manual,Direct users,0,40,15,,Active,Production,High
+APP-031,Workforce Scheduling,SAML,IT Operations,Active,tech.contact31@example.com,test.user31@example.com,SCIM,Security group,0,0,5,210,Active,Production,Medium
+APP-032,Asset Management,OIDC,Data Platform,Active,tech.contact32@example.com,test.user32@example.com,Just-in-time,Security group,1,0,12,,Active,Production,Medium
+APP-033,Mobile Device Management,SAML,Identity Team,Active,tech.contact33@example.com,,Manual,Security group,2,0,45,90,Active,Production,High
+APP-034,Endpoint Protection Console,OIDC,,Missing,tech.contact34@example.com,test.user34@example.com,SCIM,Security group,3,0,120,,Active,Production,Medium
+APP-035,SIEM Console,SAML,Finance Systems,Active,tech.contact35@example.com,test.user35@example.com,Just-in-time,Security group,4,0,8,180,Active,Production,Critical
+APP-036,Vulnerability Scanner,OIDC,Retail Systems,Active,tech.contact36@example.com,test.user36@example.com,Manual,Direct users,0,82,20,,Active,Production,High
+APP-037,Backup Console,SAML,Digital Platform,Active,tech.contact37@example.com,test.user37@example.com,SCIM,Security group,2,0,95,8,Active,Production,Medium
+APP-038,File Sharing,OIDC,Security Operations,Active,tech.contact38@example.com,,Just-in-time,Security group,3,0,3,,Active,Production,Medium
+APP-039,Video Conferencing,LDAP,,Missing,tech.contact39@example.com,test.user39@example.com,Manual,Security group,4,0,180,,Active,Production,High
+APP-040,Chat Collaboration,API key,Data Platform,Active,tech.contact40@example.com,test.user40@example.com,SCIM,Security group,1,0,15,,Active,Production,Medium

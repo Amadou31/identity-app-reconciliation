@@ -1,0 +1,53 @@
+app_id,app_name,severity,finding,evidence,recommended_action,owner_team,status
+APP-004,Learning Management,High,Missing or departed application owner,Owner status: Missing,Assign an accountable owner team and confirm technical and test contacts.,Unassigned,Open
+APP-007,Point of Sale Reporting,High,No recent sign-in activity,Last sign-in was 95 days ago,Confirm whether the integration is still required. Disable or remove if orphaned.,IT Operations,Open
+APP-007,Point of Sale Reporting,High,SAML certificate expiring soon,Certificate expires in 8 days,Schedule certificate rollover with owner and test contact. Validate in test first.,IT Operations,Open
+APP-008,Inventory Management,High,Missing or departed application owner,Owner status: Departed,Assign an accountable owner team and confirm technical and test contacts.,Former Employee,Open
+APP-009,Warehouse Management,High,No recent sign-in activity,Last sign-in was 180 days ago,Confirm whether the integration is still required. Disable or remove if orphaned.,Identity Team,Open
+APP-011,E-commerce Admin,High,Missing or departed application owner,Owner status: Missing,Assign an accountable owner team and confirm technical and test contacts.,Unassigned,Open
+APP-015,VPN Gateway,High,Manual provisioning for critical application,Critical application uses manual provisioning,"Evaluate SCIM or governed provisioning and add joiner, mover, leaver controls.",IT Operations,Open
+APP-017,IT Service Management,High,SAML certificate expiring soon,Certificate expires in 8 days,Schedule certificate rollover with owner and test contact. Validate in test first.,Identity Team,Open
+APP-019,CI CD Pipeline,High,Missing or departed application owner,Owner status: Missing,Assign an accountable owner team and confirm technical and test contacts.,Unassigned,Open
+APP-023,Expense Management,High,Missing or departed application owner,Owner status: Departed,Assign an accountable owner team and confirm technical and test contacts.,Former Employee,Open
+APP-024,Travel Booking,High,No recent sign-in activity,Last sign-in was 120 days ago,Confirm whether the integration is still required. Disable or remove if orphaned.,Data Platform,Open
+APP-027,Store Operations,High,Missing or departed application owner,Owner status: Missing,Assign an accountable owner team and confirm technical and test contacts.,Unassigned,Open
+APP-027,Store Operations,High,No recent sign-in activity,Last sign-in was 95 days ago,Confirm whether the integration is still required. Disable or remove if orphaned.,Unassigned,Open
+APP-027,Store Operations,High,SAML certificate expiring soon,Certificate expires in 8 days,Schedule certificate rollover with owner and test contact. Validate in test first.,Unassigned,Open
+APP-029,Gift Card Platform,High,No recent sign-in activity,Last sign-in was 180 days ago,Confirm whether the integration is still required. Disable or remove if orphaned.,Digital Platform,Open
+APP-034,Endpoint Protection Console,High,Missing or departed application owner,Owner status: Missing,Assign an accountable owner team and confirm technical and test contacts.,Unassigned,Open
+APP-037,Backup Console,High,SAML certificate expiring soon,Certificate expires in 8 days,Schedule certificate rollover with owner and test contact. Validate in test first.,Digital Platform,Open
+APP-039,Video Conferencing,High,Missing or departed application owner,Owner status: Missing,Assign an accountable owner team and confirm technical and test contacts.,Unassigned,Open
+APP-039,Video Conferencing,High,No recent sign-in activity,Last sign-in was 180 days ago,Confirm whether the integration is still required. Disable or remove if orphaned.,Unassigned,Open
+APP-002,Payroll,Medium,Direct user assignments,14 users assigned directly,Move access to a governed security group with an owner and access review.,HR Technology,Open
+APP-003,Benefits Enrollment,Medium,Missing test contact,No test contact recorded,Add a test contact who can validate SSO changes before production release.,Finance Systems,Open
+APP-004,Learning Management,Medium,No recent sign-in activity,Last sign-in was 120 days ago,Confirm whether the integration is still required. Disable or remove if orphaned.,Unassigned,Open
+APP-006,Time and Attendance,Medium,Direct user assignments,42 users assigned directly,Move access to a governed security group with an owner and access review.,Security Operations,Open
+APP-007,Point of Sale Reporting,Medium,Missing test contact,No test contact recorded,Add a test contact who can validate SSO changes before production release.,IT Operations,Open
+APP-009,Warehouse Management,Medium,Legacy authentication pattern,Protocol: LDAP,Assess migration to SAML or OIDC and document compensating controls.,Identity Team,Open
+APP-010,Order Management,Medium,Direct user assignments,70 users assigned directly,Move access to a governed security group with an owner and access review.,HR Technology,Open
+APP-010,Order Management,Medium,Legacy authentication pattern,Protocol: API key,Assess migration to SAML or OIDC and document compensating controls.,HR Technology,Open
+APP-012,Customer Support CRM,Medium,Missing test contact,No test contact recorded,Add a test contact who can validate SSO changes before production release.,Retail Systems,Open
+APP-014,Email Security Gateway,Medium,Direct user assignments,13 users assigned directly,Move access to a governed security group with an owner and access review.,Security Operations,Open
+APP-014,Email Security Gateway,Medium,No recent sign-in activity,Last sign-in was 120 days ago,Confirm whether the integration is still required. Disable or remove if orphaned.,Security Operations,Open
+APP-015,VPN Gateway,Medium,Active application with no assignments,No assigned groups or direct users,Confirm whether this is an orphaned integration. Remove if not required.,IT Operations,Open
+APP-016,Privileged Access Vault,Medium,Missing test contact,No test contact recorded,Add a test contact who can validate SSO changes before production release.,Data Platform,Open
+APP-017,IT Service Management,Medium,No recent sign-in activity,Last sign-in was 95 days ago,Confirm whether the integration is still required. Disable or remove if orphaned.,Identity Team,Open
+APP-018,Code Repository,Medium,Direct user assignments,41 users assigned directly,Move access to a governed security group with an owner and access review.,HR Technology,Open
+APP-019,CI CD Pipeline,Medium,Legacy authentication pattern,Protocol: LDAP,Assess migration to SAML or OIDC and document compensating controls.,Unassigned,Open
+APP-019,CI CD Pipeline,Medium,No recent sign-in activity,Last sign-in was 180 days ago,Confirm whether the integration is still required. Disable or remove if orphaned.,Unassigned,Open
+APP-020,Cloud Console,Medium,Legacy authentication pattern,Protocol: API key,Assess migration to SAML or OIDC and document compensating controls.,Retail Systems,Open
+APP-021,Data Warehouse,Medium,Missing test contact,No test contact recorded,Add a test contact who can validate SSO changes before production release.,Digital Platform,Open
+APP-022,Business Intelligence,Medium,Direct user assignments,69 users assigned directly,Move access to a governed security group with an owner and access review.,Security Operations,Open
+APP-026,Vendor Portal,Medium,Direct user assignments,12 users assigned directly,Move access to a governed security group with an owner and access review.,HR Technology,Open
+APP-028,Loss Prevention Case Management,Medium,Missing test contact,No test contact recorded,Add a test contact who can validate SSO changes before production release.,Retail Systems,Open
+APP-029,Gift Card Platform,Medium,Legacy authentication pattern,Protocol: LDAP,Assess migration to SAML or OIDC and document compensating controls.,Digital Platform,Open
+APP-030,Loyalty Platform,Medium,Direct user assignments,40 users assigned directly,Move access to a governed security group with an owner and access review.,Security Operations,Open
+APP-030,Loyalty Platform,Medium,Legacy authentication pattern,Protocol: API key,Assess migration to SAML or OIDC and document compensating controls.,Security Operations,Open
+APP-031,Workforce Scheduling,Medium,Active application with no assignments,No assigned groups or direct users,Confirm whether this is an orphaned integration. Remove if not required.,IT Operations,Open
+APP-033,Mobile Device Management,Medium,Missing test contact,No test contact recorded,Add a test contact who can validate SSO changes before production release.,Identity Team,Open
+APP-034,Endpoint Protection Console,Medium,No recent sign-in activity,Last sign-in was 120 days ago,Confirm whether the integration is still required. Disable or remove if orphaned.,Unassigned,Open
+APP-036,Vulnerability Scanner,Medium,Direct user assignments,82 users assigned directly,Move access to a governed security group with an owner and access review.,Retail Systems,Open
+APP-037,Backup Console,Medium,No recent sign-in activity,Last sign-in was 95 days ago,Confirm whether the integration is still required. Disable or remove if orphaned.,Digital Platform,Open
+APP-038,File Sharing,Medium,Missing test contact,No test contact recorded,Add a test contact who can validate SSO changes before production release.,Security Operations,Open
+APP-039,Video Conferencing,Medium,Legacy authentication pattern,Protocol: LDAP,Assess migration to SAML or OIDC and document compensating controls.,Unassigned,Open
+APP-040,Chat Collaboration,Medium,Legacy authentication pattern,Protocol: API key,Assess migration to SAML or OIDC and document compensating controls.,Data Platform,Open
