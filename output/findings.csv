@@ -24,6 +24,7 @@ APP-004,Learning Management,Medium,No recent sign-in activity,Last sign-in was 1
 APP-006,Time and Attendance,Medium,Direct user assignments,42 users assigned directly,Move access to a governed security group with an owner and access review.,Security Operations,Open
 APP-007,Point of Sale Reporting,Medium,Missing test contact,No test contact recorded,Add a test contact who can validate SSO changes before production release.,IT Operations,Open
 APP-009,Warehouse Management,Medium,Legacy authentication pattern,Protocol: LDAP,Assess migration to SAML or OIDC and document compensating controls.,Identity Team,Open
+APP-009,Warehouse Management,Medium,Missing technical contact,No technical contact recorded,Add a technical contact who can support SSO changes and outages.,Identity Team,Open
 APP-010,Order Management,Medium,Direct user assignments,70 users assigned directly,Move access to a governed security group with an owner and access review.,HR Technology,Open
 APP-010,Order Management,Medium,Legacy authentication pattern,Protocol: API key,Assess migration to SAML or OIDC and document compensating controls.,HR Technology,Open
 APP-012,Customer Support CRM,Medium,Missing test contact,No test contact recorded,Add a test contact who can validate SSO changes before production release.,Retail Systems,Open
@@ -38,6 +39,7 @@ APP-019,CI CD Pipeline,Medium,No recent sign-in activity,Last sign-in was 180 da
 APP-020,Cloud Console,Medium,Legacy authentication pattern,Protocol: API key,Assess migration to SAML or OIDC and document compensating controls.,Retail Systems,Open
 APP-021,Data Warehouse,Medium,Missing test contact,No test contact recorded,Add a test contact who can validate SSO changes before production release.,Digital Platform,Open
 APP-022,Business Intelligence,Medium,Direct user assignments,69 users assigned directly,Move access to a governed security group with an owner and access review.,Security Operations,Open
+APP-024,Travel Booking,Medium,Missing technical contact,No technical contact recorded,Add a technical contact who can support SSO changes and outages.,Data Platform,Open
 APP-026,Vendor Portal,Medium,Direct user assignments,12 users assigned directly,Move access to a governed security group with an owner and access review.,HR Technology,Open
 APP-028,Loss Prevention Case Management,Medium,Missing test contact,No test contact recorded,Add a test contact who can validate SSO changes before production release.,Retail Systems,Open
 APP-029,Gift Card Platform,Medium,Legacy authentication pattern,Protocol: LDAP,Assess migration to SAML or OIDC and document compensating controls.,Digital Platform,Open
