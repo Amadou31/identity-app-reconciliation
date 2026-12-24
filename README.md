@@ -16,6 +16,7 @@ This lab uses synthetic retail-style application data. It does not contain real 
 ## Findings rules
 - Missing or departed application owner
 - Missing test contact
+- Missing technical contact
 - No sign-in activity in more than 90 days
 - SAML certificate expiring within 60 days
 - Direct user assignments instead of governed groups
@@ -31,9 +32,9 @@ python3 scripts/reconcile_apps.py
 ## Results
 
 - **Applications reviewed:** 40
-- **Total findings:** 52
+- **Total findings:** 54
 - **High findings:** 19
-- **Medium findings:** 33
+- **Medium findings:** 35
 
 Top finding categories:
 
@@ -50,6 +51,8 @@ Examples of High findings requiring priority review:
 - VPN Gateway used manual provisioning for a critical application.
 
 ## Screenshots
+
+*Taken before the missing technical contact check was added, so they show 52 findings instead of 54.*
 
 ### Terminal summary
 ![Terminal summary](screenshots/01-terminal-summary.png)
